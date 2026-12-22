@@ -1,1 +1,0 @@
-# galaksi-inget-soal-ibu
